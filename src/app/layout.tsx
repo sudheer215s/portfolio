@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { Lora, Roboto_Mono } from "next/font/google";
+import localFont from "next/font/local";
 import "./globals.css";
 import { ThemeProvider } from "@/components/theme-provider";
 import { JsonLd } from "@/components/json-ld";
@@ -8,20 +8,24 @@ import { DOMAINS } from "@/data/technical-expertise";
 
 // One reading face for the whole site, including the menu. Weight 400 is the
 // text; 500 and 600 stay available for the few labels that are heavier.
-const lora = Lora({
-  subsets: ["latin"],
-  weight: ["400", "500", "600"],
+// Self-hosted copies of the Google Fonts files (latin subset, variable weight):
+// next/font/google fails to build when Google returns its newer /l/font URLs.
+const lora = localFont({
+  src: "./fonts/lora-latin.woff2",
+  weight: "400 700",
   display: "swap",
   variable: "--font-lora",
+  adjustFontFallback: "Times New Roman",
 });
 
 // Code and small labels only. The first screen does not use it, so it is not preloaded.
-const robotoMono = Roboto_Mono({
-  subsets: ["latin"],
-  weight: ["400", "700"],
+const robotoMono = localFont({
+  src: "./fonts/roboto-mono-latin.woff2",
+  weight: "100 700",
   display: "swap",
   preload: false,
   variable: "--font-roboto-mono",
+  adjustFontFallback: "Arial",
 });
 
 export const metadata: Metadata = {
