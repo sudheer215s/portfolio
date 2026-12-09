@@ -1,4 +1,4 @@
-# Sudheer Singh — AI Systems Builder
+# Sudheer Singh — AI Engineer
 
 Personal site for Sudheer Singh. The visual system and app shell come from [rakeshnitb23/Portfolio](https://github.com/rakeshnitb23/Portfolio). The biography, employment, projects, and writing are Sudheer's, taken from `Dev/v2/portfolio` and the profile brief.
 

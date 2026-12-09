@@ -13,7 +13,7 @@ const dmButton = `${dmBase} border-border bg-card text-foreground`;
 export const metadata: Metadata = {
   title: "Contact",
   description:
-    "Get in touch with Sudheer Singh, an AI Systems Builder in New Delhi, open to AI / LLM roles that own production reliability.",
+    "Get in touch with Sudheer Singh, an AI engineer in Bengaluru, open to AI / LLM roles that own production reliability.",
   alternates: { canonical: "/contact" },
 };
 
@@ -24,7 +24,7 @@ export default function ContactPage() {
         Let&apos;s talk
       </h1>
       <p className="text-foreground/70 leading-relaxed mb-10">
-        Sudheer Singh is an AI Systems Builder at C-DOT in New Delhi, open to
+        Sudheer Singh is an AI engineer at C-DOT in Bengaluru, open to
         AI / LLM roles that own production reliability. Reach out about hiring
         or a project. Email is the fastest path.
       </p>

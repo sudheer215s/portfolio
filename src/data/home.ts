@@ -41,7 +41,7 @@ export const home: HomeContent = {
   name: PERSON.name,
   photo: "/images/sudheer.jpg",
   bio: [
-    "I'm an AI Systems Builder in New Delhi. I build the production layer of AI-powered products: retrieval that can cite a source, pipelines with a latency budget, and systems that refuse when the evidence isn't there.",
+    "I'm an AI engineer in Bengaluru. I build the production layer of AI-powered products: retrieval that can cite a source, pipelines with a latency budget, and systems that refuse when the evidence isn't there.",
     "By day I'm a Scientist-B at C-DOT, India's government telecom R&D lab. For three years I've owned high-availability backends for national call routing — a PostgreSQL cluster at 99.99% uptime, and IMS/ENUM lookups I made 40% faster under peak load.",
     "On my own time I'm building [ClauseNotebook](/projects/clausenotebook), a citation-grounded copilot for public 3GPP specs. Stage 1 ingestion is in the repo; retrieval and abstention are next. I also shipped [TranslateLive](/projects/translatelive), a voice pipeline that stays under three seconds. I studied computer science at MANIT Bhopal. If you're hiring for an AI / LLM role that owns production reliability, [get in touch](/contact).",
   ],

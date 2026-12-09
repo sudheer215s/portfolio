@@ -1,19 +1,19 @@
-// Production domain is env-driven. Set NEXT_PUBLIC_SITE_URL when the site has one.
-export const SITE_URL = process.env.NEXT_PUBLIC_SITE_URL || "http://localhost:3000";
+// Production domain. Override with NEXT_PUBLIC_SITE_URL (e.g. after moving to a custom domain).
+export const SITE_URL = process.env.NEXT_PUBLIC_SITE_URL || "https://portfolio-henna-psi-85.vercel.app";
 
 export const SITE_NAME = "Sudheer Singh";
 
-export const SITE_TITLE = "Sudheer Singh — AI Systems Builder";
+export const SITE_TITLE = "Sudheer Singh — AI Engineer (RAG, LLM Evals, Agent Guardrails)";
 
 export const SITE_DESCRIPTION =
-  "Backend engineer for AI-powered products. Three years on India's national telecom infrastructure — 99.99% uptime, 40% faster lookups. Building citation-grounded RAG for 3GPP.";
+  "Sudheer Singh is an AI engineer in Bengaluru building citation-grounded RAG, LLM evals and agent guardrails, with 3+ years on India's national telecom backends at C-DOT (99.99% uptime, 40% faster lookups).";
 
 export const PERSON = {
   name: "Sudheer Singh",
   email: "singhsudheer215@gmail.com",
-  jobTitle: "AI Systems Builder",
-  location: "New Delhi, India",
-  locality: "New Delhi",
+  jobTitle: "AI Engineer",
+  location: "Bengaluru, India",
+  locality: "Bengaluru",
   github: "https://github.com/sudheer215s",
   githubHandle: "sudheer215s",
   linkedin: "https://linkedin.com/in/sudheer-singh-975889195",

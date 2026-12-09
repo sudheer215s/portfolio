@@ -8,7 +8,7 @@ import matter from "gray-matter";
 const ROOT = process.cwd();
 const CONTENT_ROOT = path.join(ROOT, "content");
 const PUBLIC_ROOT = path.join(ROOT, "public");
-const SITE_URL = process.env.NEXT_PUBLIC_SITE_URL || "http://localhost:3000";
+const SITE_URL = process.env.NEXT_PUBLIC_SITE_URL || "https://portfolio-henna-psi-85.vercel.app";
 
 function readCollection(dir) {
   const full = path.join(CONTENT_ROOT, dir);
@@ -29,7 +29,7 @@ const projects = readCollection("projects");
 const writing = readCollection("writing");
 
 const aboutSummary =
-  "Sudheer Singh is an AI Systems Builder in New Delhi. He is a Scientist-B at C-DOT, building high-availability backends for India's national telecom infrastructure (99.99% Postgres uptime, 40% faster IMS/ENUM lookups). His personal work is ClauseNotebook, a citation-grounded 3GPP copilot in Stage 1, and TranslateLive, a voice pipeline under three seconds. He holds a B.Tech in Computer Science and Engineering from MANIT Bhopal.";
+  "Sudheer Singh is an AI engineer in Bengaluru. He is a Scientist-B at C-DOT, building high-availability backends for India's national telecom infrastructure (99.99% Postgres uptime, 40% faster IMS/ENUM lookups). His personal work is ClauseNotebook, a citation-grounded 3GPP copilot in Stage 1, and TranslateLive, a voice pipeline under three seconds. He holds a B.Tech in Computer Science and Engineering from MANIT Bhopal.";
 
 function section(title, entries, basePath) {
   if (entries.length === 0) return "";
