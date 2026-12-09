@@ -1,10 +1,11 @@
 ---
 title: "Distributed Social Backend"
-summary: "A personal systems exercise: five NestJS services, a Kafka transactional outbox, Redis fan-out timelines, and Elasticsearch. No public repository and no user-count claim."
+summary: "A personal systems exercise: five NestJS services, a Kafka transactional outbox, Redis fan-out timelines, and Elasticsearch."
 date: "2025-11-01"
 stack: ["NestJS", "TypeScript", "PostgreSQL", "Kafka", "Redis", "gRPC", "Elasticsearch", "Kubernetes"]
 role: "Solo, personal"
-outcome: "The artifact is this write-up. There is no public repo, no user count, and no QPS claim."
+outcome: "Backend MVP in progress. No user-count or QPS claim."
+repo: "https://github.com/sudheer215s/social-backend"
 ---
 
 A social graph, a feed, search, and notifications cannot honestly live in one process if the point is to practice distributed writes. Dual-writing a row to PostgreSQL and an event to Kafka is how you get a timeline that never sees a post that "succeeded."
@@ -15,7 +16,7 @@ This is a personal systems exercise. It is not a hosted product.
 
 Domain-separated services. No dual-write to the database and the log. Timeline reads should be cheap after a write. Notifications have to cross process boundaries. Auth should not be reimplemented five times.
 
-There is **no public repository**. I will not invent a GitHub URL. I am happy to walk the design in an interview.
+The code is public: [github.com/sudheer215s/social-backend](https://github.com/sudheer215s/social-backend). I am happy to walk the design in an interview.
 
 ## Design
 

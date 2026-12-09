@@ -22,12 +22,13 @@ export interface SideProject {
 // Cards on the Projects page (/side-projects).
 export const SIDE_PROJECTS: SideProject[] = [
   {
-    title: "ClauseNotebook",
+    title: "toolism",
     description:
-      "Citation-grounded 3GPP standards copilot. Stage 1 ingestion is public: versioned JSON manifest, SHA-256, idempotent CLI. Public 3GPP PDFs only.",
+      "Co-created with Rakesh Singh. Measures and trims the tokens agents re-send in tool and MCP schemas, verifies the slimmed schema accepts the same calls, and gates PRs on a token budget in CI.",
     language: "Python",
-    href: "/projects/clausenotebook",
-    code: "https://github.com/sudheer215s/ClauseNotebook",
+    href: "https://github.com/rakeshnitb23/toolism",
+    code: "https://github.com/rakeshnitb23/toolism",
+    website: "https://pypi.org/project/toolism/",
   },
   {
     title: "TranslateLive",
@@ -38,15 +39,24 @@ export const SIDE_PROJECTS: SideProject[] = [
     code: "https://github.com/sudheer215s/TranslateLive",
   },
   {
+    title: "Opfence",
+    description:
+      "Early development. A Go proxy that checks every cloud-API and MCP call an AI coding agent makes, then allows it, asks a human, or blocks it.",
+    language: "Go",
+  },
+  {
     title: "Distributed Social Backend",
     description:
-      "Personal systems exercise: five NestJS services, a Kafka transactional outbox, Redis fan-out, and Elasticsearch. No public repository.",
+      "Five NestJS services over gRPC, a Kafka transactional outbox, Redis fan-out timelines, and Elasticsearch search.",
     language: "TypeScript",
     href: "/projects/distributed-social",
+    code: "https://github.com/sudheer215s/social-backend",
   },
-  { title: "Placeholder Project 04", description: "A one or two sentence description of the project goes here.", language: "TBD" },
-  { title: "Placeholder Project 05", description: "A one or two sentence description of the project goes here.", language: "TBD" },
-  { title: "Placeholder Project 06", description: "A one or two sentence description of the project goes here.", language: "TBD" },
-  { title: "Placeholder Project 07", description: "A one or two sentence description of the project goes here.", language: "TBD" },
-  { title: "Placeholder Project 08", description: "A one or two sentence description of the project goes here.", language: "TBD" },
+  {
+    title: "ClauseNotebook",
+    description:
+      "Citation-grounded copilot for public 3GPP specs. Provenance-first ingestion: versioned JSON manifest, SHA-256, idempotent CLI.",
+    language: "Python",
+    href: "/projects/clausenotebook",
+  },
 ];

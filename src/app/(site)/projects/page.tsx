@@ -19,10 +19,10 @@ export default function ProjectsPage() {
         Projects
       </h1>
       <p className="text-foreground/70 leading-relaxed mb-10">
-        Three systems. ClauseNotebook is provenance-first ingestion for public
-        3GPP specs. TranslateLive is a voice pipeline with a three-second
-        budget. The distributed social backend is an architecture exercise in
-        outbox writes and fan-out, with no public repository.
+        Write-ups of three systems. TranslateLive is a voice pipeline with a
+        three-second budget. The distributed social backend practises outbox
+        writes and fan-out. ClauseNotebook is provenance-first ingestion for
+        public 3GPP specs.
       </p>
 
       <div className="flex flex-col divide-y divide-border">

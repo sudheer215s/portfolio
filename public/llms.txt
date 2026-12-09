@@ -1,11 +1,11 @@
 # Sudheer Singh
 
-Sudheer Singh is an AI engineer in Bengaluru. He is a Scientist-B at C-DOT, building high-availability backends for India's national telecom infrastructure (99.99% Postgres uptime, 40% faster IMS/ENUM lookups). His personal work is ClauseNotebook, a citation-grounded 3GPP copilot in Stage 1, and TranslateLive, a voice pipeline under three seconds. He holds a B.Tech in Computer Science and Engineering from MANIT Bhopal.
+Sudheer Singh is an AI engineer in Bengaluru. He is an AI Engineer at C-DOT, India's national telecom R&D lab, where he built SpecAnchor, citation-grounded compliance Q&A over 3GPP standards, and owns backends for 500M+ subscribers (99.99% uptime, p99 under 1 s). He co-created toolism, an LLM tool-schema token optimizer, and built TranslateLive, a voice pipeline under three seconds. He holds a B.Tech in Computer Science and Engineering from MANIT Bhopal.
 
 ## Projects
 
 - [ClauseNotebook](https://portfolio-henna-psi-85.vercel.app/projects/clausenotebook): Citation-grounded 3GPP copilot. Stage 1 is provenance: a versioned JSON manifest, SHA-256, an idempotent CLI, and PyMuPDF4LLM. Public specs only. Retrieval is next.
-- [Distributed Social Backend](https://portfolio-henna-psi-85.vercel.app/projects/distributed-social): A personal systems exercise: five NestJS services, a Kafka transactional outbox, Redis fan-out timelines, and Elasticsearch. No public repository and no user-count claim.
+- [Distributed Social Backend](https://portfolio-henna-psi-85.vercel.app/projects/distributed-social): A personal systems exercise: five NestJS services, a Kafka transactional outbox, Redis fan-out timelines, and Elasticsearch.
 - [TranslateLive](https://portfolio-henna-psi-85.vercel.app/projects/translatelive): Real-time voice translation under a hard latency budget. Deepgram speech-to-text, GPT translation, and text-to-speech, under 3 seconds, with more than ten concurrent sessions.
 
 ## Writing

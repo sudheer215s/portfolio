@@ -41,17 +41,18 @@ export const home: HomeContent = {
   name: PERSON.name,
   photo: "/images/sudheer.jpg",
   bio: [
-    "I'm an AI engineer in Bengaluru. I build the production layer of AI-powered products: retrieval that can cite a source, pipelines with a latency budget, and systems that refuse when the evidence isn't there.",
-    "By day I'm a Scientist-B at C-DOT, India's government telecom R&D lab. For three years I've owned high-availability backends for national call routing — a PostgreSQL cluster at 99.99% uptime, and IMS/ENUM lookups I made 40% faster under peak load.",
-    "On my own time I'm building [ClauseNotebook](/projects/clausenotebook), a citation-grounded copilot for public 3GPP specs. Stage 1 ingestion is in the repo; retrieval and abstention are next. I also shipped [TranslateLive](/projects/translatelive), a voice pipeline that stays under three seconds. I studied computer science at MANIT Bhopal. If you're hiring for an AI / LLM role that owns production reliability, [get in touch](/contact).",
+    "I'm an AI engineer in Bengaluru. I build the production layer of AI-powered products: retrieval that can cite a source, evals that gate every release, and systems that refuse when the evidence isn't there.",
+    "I'm an AI Engineer at C-DOT, India's national telecom R&D lab. There I built SpecAnchor, a compliance Q&A system over 3GPP standards that answers only with clause-level citations a reviewer can check, or abstains. Hybrid retrieval in PostgreSQL (pgvector + BM25, reranked) reaches 92% recall@5, answers hold 94% citation faithfulness, and every release passes eval gates and a 30+ case adversarial suite.",
+    "I also own the backend for national subscriber routing: 500M+ subscribers, millions of real-time lookups a day at p99 under 1 s, and a PostgreSQL cluster I set up with automatic failover at 99.99% uptime.",
+    "In the open, I co-created [toolism](https://github.com/rakeshnitb23/toolism), a Python library and CLI that trims the tokens agents re-send in tool and MCP schemas, and I shipped [TranslateLive](/projects/translatelive), a voice pipeline that stays under three seconds. I studied computer science at NIT Bhopal. If you're hiring for an AI / LLM role, [get in touch](/contact).",
   ],
   projects: [
     {
-      title: "ClauseNotebook",
+      title: "toolism",
       summary:
-        "Citation-grounded 3GPP copilot. Stage 1 is provenance: a versioned manifest, SHA-256, and an idempotent CLI. Public specs only.",
-      href: "/projects/clausenotebook",
-      github: "https://github.com/sudheer215s/ClauseNotebook",
+        "Co-created with Rakesh Singh: measures and trims the tokens agents re-send in tool and MCP schemas, and checks the slimmed schema accepts the same calls. On PyPI.",
+      href: "https://github.com/rakeshnitb23/toolism",
+      github: "https://github.com/rakeshnitb23/toolism",
     },
     {
       title: "TranslateLive",
@@ -66,7 +67,6 @@ export const home: HomeContent = {
   socials: [
     { type: "email", label: PERSON.email, href: `mailto:${PERSON.email}` },
     { type: "linkedin", label: PERSON.linkedinHandle, href: PERSON.linkedin },
-    { type: "x", label: "X", href: "" },
     { type: "github", label: PERSON.githubHandle, href: PERSON.github },
   ],
 };

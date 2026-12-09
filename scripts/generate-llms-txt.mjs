@@ -29,7 +29,7 @@ const projects = readCollection("projects");
 const writing = readCollection("writing");
 
 const aboutSummary =
-  "Sudheer Singh is an AI engineer in Bengaluru. He is a Scientist-B at C-DOT, building high-availability backends for India's national telecom infrastructure (99.99% Postgres uptime, 40% faster IMS/ENUM lookups). His personal work is ClauseNotebook, a citation-grounded 3GPP copilot in Stage 1, and TranslateLive, a voice pipeline under three seconds. He holds a B.Tech in Computer Science and Engineering from MANIT Bhopal.";
+  "Sudheer Singh is an AI engineer in Bengaluru. He is an AI Engineer at C-DOT, India's national telecom R&D lab, where he built SpecAnchor, citation-grounded compliance Q&A over 3GPP standards, and owns backends for 500M+ subscribers (99.99% uptime, p99 under 1 s). He co-created toolism, an LLM tool-schema token optimizer, and built TranslateLive, a voice pipeline under three seconds. He holds a B.Tech in Computer Science and Engineering from MANIT Bhopal.";
 
 function section(title, entries, basePath) {
   if (entries.length === 0) return "";

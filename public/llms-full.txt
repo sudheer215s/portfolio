@@ -1,12 +1,12 @@
 # Sudheer Singh
 
-Sudheer Singh is an AI engineer in Bengaluru. He is a Scientist-B at C-DOT, building high-availability backends for India's national telecom infrastructure (99.99% Postgres uptime, 40% faster IMS/ENUM lookups). His personal work is ClauseNotebook, a citation-grounded 3GPP copilot in Stage 1, and TranslateLive, a voice pipeline under three seconds. He holds a B.Tech in Computer Science and Engineering from MANIT Bhopal.
+Sudheer Singh is an AI engineer in Bengaluru. He is an AI Engineer at C-DOT, India's national telecom R&D lab, where he built SpecAnchor, citation-grounded compliance Q&A over 3GPP standards, and owns backends for 500M+ subscribers (99.99% uptime, p99 under 1 s). He co-created toolism, an LLM tool-schema token optimizer, and built TranslateLive, a voice pipeline under three seconds. He holds a B.Tech in Computer Science and Engineering from MANIT Bhopal.
 
 ---
 
 # About
 
-Sudheer Singh is an AI engineer in Bengaluru. He is a Scientist-B at C-DOT, building high-availability backends for India's national telecom infrastructure (99.99% Postgres uptime, 40% faster IMS/ENUM lookups). His personal work is ClauseNotebook, a citation-grounded 3GPP copilot in Stage 1, and TranslateLive, a voice pipeline under three seconds. He holds a B.Tech in Computer Science and Engineering from MANIT Bhopal.
+Sudheer Singh is an AI engineer in Bengaluru. He is an AI Engineer at C-DOT, India's national telecom R&D lab, where he built SpecAnchor, citation-grounded compliance Q&A over 3GPP standards, and owns backends for 500M+ subscribers (99.99% uptime, p99 under 1 s). He co-created toolism, an LLM tool-schema token optimizer, and built TranslateLive, a voice pipeline under three seconds. He holds a B.Tech in Computer Science and Engineering from MANIT Bhopal.
 
 ---
 
@@ -28,7 +28,7 @@ So I started at the foundation, not at the chat box. The pipeline shall not emit
 
 Source PDFs are registered in a versioned JSON manifest with metadata and SHA-256 hashes, so a later citation can resolve to a byte-identical document version. Registration is idempotent. Manifest writes are atomic. The CLI enforces repository-contained source paths. PyMuPDF4LLM converts each PDF to Markdown. Documents move through explicit states: `registered` → `converted`. The repository stores pointers and hashes, not a dump of PDF bytes.
 
-The code is public: [github.com/sudheer215s/ClauseNotebook](https://github.com/sudheer215s/ClauseNotebook).
+The repository is private for now.
 
 ## What is not claimed
 
@@ -50,7 +50,7 @@ This is a personal systems exercise. It is not a hosted product.
 
 Domain-separated services. No dual-write to the database and the log. Timeline reads should be cheap after a write. Notifications have to cross process boundaries. Auth should not be reimplemented five times.
 
-There is **no public repository**. I will not invent a GitHub URL. I am happy to walk the design in an interview.
+The code is public: [github.com/sudheer215s/social-backend](https://github.com/sudheer215s/social-backend). I am happy to walk the design in an interview.
 
 ## Design
 

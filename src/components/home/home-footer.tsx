@@ -51,14 +51,10 @@ export function HomeFooter() {
               <FaLinkedin className="size-4" aria-hidden="true" />
               LinkedIn
             </a>
-            {home.xDm ? (
+            {home.xDm && (
               <a href={home.xDm} {...newTab} className={outlineButton}>
                 <FaXTwitter className="size-4" aria-hidden="true" />X
               </a>
-            ) : (
-              <span className={cn(outlineButton, "cursor-default opacity-50")}>
-                <FaXTwitter className="size-4" aria-hidden="true" />X
-              </span>
             )}
           </div>
         </div>
