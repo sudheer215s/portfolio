@@ -1,18 +1,10 @@
-# Sudheer Singh — portfolio v4
+# Sudheer Singh: portfolio
 
-Readable Colorlib-style layout (from [Utkarsh’s portfolio](https://utkarshexample.github.io/portfolio/)) with the **v3 paper-and-gold theme**.
+My personal site: [portfolio-henna-psi-85.vercel.app](https://portfolio-henna-psi-85.vercel.app). Built with Next.js, TypeScript and Tailwind, and deployed on Vercel.
 
-**Worktree:** `/Users/tereishqmein/Dev/v2/portfolio-v4` on branch `v4`.
-
-- `main` — v2 Astro spec
-- `v3` — animated paper-gold Next.js site
-- `v4` — this site
-
-Contract: [`docs/DESIGN-v4.md`](docs/DESIGN-v4.md).
+## Run locally
 
 ```bash
 npm install
-npm run dev -- --port 3001
+npm run dev
 ```
-
-Open http://127.0.0.1:3001
