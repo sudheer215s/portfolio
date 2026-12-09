@@ -9,7 +9,6 @@ export const NAV_LINKS: NavLink[] = [
   { name: "Projects", href: "/side-projects" },
   { name: "Blogs", href: "/blogs" },
   { name: "User Manual", href: "/user-manual" },
-  { name: "Books", href: "/books" },
   { name: "Resume", href: "/resume" },
   { name: "Writing", href: "/writing" },
 ];

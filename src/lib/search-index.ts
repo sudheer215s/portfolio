@@ -17,7 +17,6 @@ export function buildSearchIndex(): SearchItem[] {
     { title: "Projects", summary: "Open-source and side projects", href: "/side-projects", group: "Pages" },
     { title: "Blogs", summary: "Long-form essays", href: "/blogs", group: "Pages" },
     { title: "User Manual", summary: "How to work with me", href: "/user-manual", group: "Pages" },
-    { title: "Books", summary: "Books I've read and recommend", href: "/books", group: "Pages" },
     { title: "Resume", summary: "Experience, education, and skills", href: "/resume", group: "Pages" },
     { title: "Projects", summary: "Backend and AI systems, end to end", href: "/projects", group: "Pages" },
     { title: "Writing", summary: "Notes on retrieval, reliability, and backend systems", href: "/writing", group: "Pages" },
